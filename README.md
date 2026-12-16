@@ -1,0 +1,2 @@
+# RedoxPhone
+Redox, for AOSP!
