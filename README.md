@@ -12,9 +12,11 @@ The logo is a meeting of three things that might not have been expected to orbit
 
 - **The Android robot:** the recognizable inhabitant of the open mobile world.
 - **The Redox electron shells:** the old Redox visual language, wrapped around the robot like an orbit. They suggest motion, connection and a system larger than the device itself.
-- **The hairy heart:** a peculiar piece of Android history, rescued from an old misunderstanding and given a new purpose.
+- **The rusty-red heart:** the hairy heart's afterlife, recolored as rust. It carries the memory of a past that was erased, then resurrected and given a different meaning.
 
 The robot gives the emblem a body. The heart gives it a reason to beat. The orbit gives it somewhere to go.
+
+The heart's rusty red is intentional. It is not merely a color choice or a reference to the name Redox: it stands for a past that seemed to have disappeared, but was brought back and re-signified. What once survived as an oddity can become a symbol with a new purpose.
 
 And that heart is not a random joke. Its story is part of the meaning.
 
@@ -34,7 +36,15 @@ Not to preserve the mistake as a mistake, but to give its afterlife a home. The 
 
 There is something wonderfully human in that. We make things, misunderstand things, laugh at what we have made, and sometimes decide that the unexpected result deserves to stay.
 
-The heart in this logo is no longer an accident. It is a deliberate act of affection toward an accidental icon.
+The heart in this logo is no longer an accident. It is a deliberate act of affection toward an accidental icon. Its new rusty-red color gives that affection another layer: the recovery of something nearly lost, not by pretending the past never happened, but by letting it mean something new.
+
+## 🦀 RedoxOS: an Android ecosystem, without Android
+
+RedoxPhone points toward an unusual destination: **bringing RedoxOS to the world of Android devices without making Android the operating system underneath.** The Galaxy S20 FE is the hardware target, not a declaration that RedoxOS is Android, an Android distribution, or dependent on the Android framework.
+
+That distinction is the heart of the project. Android has helped shape the device ecosystem: the phones people own, the hardware families, the boot and recovery conventions, and the practical landscape in which alternative systems must find a way to exist. RedoxOS arrives as something different: an independent operating system, written in Rust, with its own kernel and userspace. The ambition is to make that independent world inhabit familiar Android-era hardware.
+
+So the Android robot in the emblem is a nod to the ecosystem and the history of the device, not the identity of the system being built. The goal is not Android with a Redox coat of paint. It is RedoxOS finding room in a world usually organized around Android devices: **an Android-shaped hardware ecosystem, running something that is not Android.** This is the project's direction, not a claim that the Galaxy S20 FE port is already complete.
 
 ## 📱 Why Redox for Galaxy S20 FE?
 
@@ -48,16 +58,16 @@ The Redox orbit around the Android robot is therefore more than a decorative flo
 
 ## ✨ What the emblem says
 
-The robot is the body.
-The heart is the pulse.
-The orbit is the journey.
-The Galaxy is the horizon.
+The robot is the memory of the ecosystem.
+The rusty-red heart is the past, recovered and re-signified.
+The orbit is RedoxOS finding its own path.
+The Galaxy is the hardware horizon.
 
 We could have drawn a perfectly polished machine and called it a day. Instead, we gave it a heart that came from a human misunderstanding, survived because people found it funny, and returned because we found meaning in keeping it.
 
 Because technology is never only the machine. It is also the people who interpret it, the stories they attach to it, the imperfections they remember, and the care with which they make something their own.
 
-**RedoxPhone: an open little world, circling a familiar Galaxy, with a heart that was never supposed to be hairy.**
+**RedoxPhone: an independent system seeking its place in a familiar hardware galaxy, carrying a rusty-red heart rescued from the past and given a future.**
 
 ## 📚 Historical references
 
