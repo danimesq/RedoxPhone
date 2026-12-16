@@ -20,16 +20,11 @@ Essa separação está alinhada ao desenho publicado do Redox: drivers são proc
 
 🌈 ## 2. O que já existe no Redox e o que isso sugere
 
-O espelho público de `redox-os/drivers` mostra:
+A organização atual do projeto coloca os componentes essenciais e os drivers em **Redox Base (`/base`)**. O README do repositório principal do Redox também identifica Base como o componente que reúne "essential system components and drivers". Portanto, a árvore `/base` é o ponto de partida para localizar e estudar a implementação vigente, incluindo a integração de input.
 
-- `inputd`, descrito como multiplexador de entrada de drivers para Orbital;
-- `input/ps2d` e `input/usbhidd`;
-- uma biblioteca `inputd` que expõe `ProducerHandle` e escreve eventos `orbclient::Event`;
-- caminhos de producer/consumer sob `/scheme/input`.
+O antigo repositório `redox-os/drivers` no GitHub é um espelho histórico e foi arquivado em 28 de abril de 2026. Ele pode ajudar a entender código legado e a proveniência de implementações antigas, mas **não representa a organização atual do código-fonte** e não deve ser indicado como destino de contribuição.
 
-Isso é uma base arquitetural útil: um driver de touchscreen pode produzir eventos através da infraestrutura de input existente, em vez de inventar uma API paralela.
-
-**Importante sobre a fonte:** o repositório GitHub `redox-os/drivers` é um espelho e aparece arquivado desde 28 de abril de 2026. O próprio README identifica o repositório GitLab como origem. Antes de abrir uma contribuição, conferir a árvore atual no GitLab e a API vigente de inputd/orbclient. O espelho é evidência da arquitetura publicada, não garantia de que os caminhos e APIs permaneçam inalterados.
+A proposta continua sendo reutilizar o pipeline de input existente, mas a auditoria deve começar pela árvore atual de `/base`: localizar ali o produtor/multiplexador de input, conferir a API vigente e seguir as dependências e convenções atuais do build system. Não presumir que nomes, caminhos ou APIs do espelho antigo continuem válidos.
 
 🌈 ## 3. Arquitetura proposta
 
@@ -260,20 +255,20 @@ Somente suporte arquitetural e interfaces genéricas necessárias para drivers u
 
 Não colocar decodificador ZT7650 no kernel.
 
-### Redox drivers
+### Redox Base (`/base`)
 
-Local natural para:
+É a árvore atual a ser investigada para implementar e integrar componentes essenciais e drivers. Os candidatos para touchscreen são:
 
-- biblioteca comum de eventos touchscreen;
+- biblioteca comum de eventos touchscreen, se a organização atual justificar uma abstração compartilhada;
 - drivers de controladores;
 - transporte HID e drivers de barramento;
-- integração com inputd.
+- integração com o pipeline de input existente.
 
-O driver deve ser um daemon userspace sempre que a arquitetura e as permissões atuais permitirem. Reutilizar crates e convenções Redox existentes em vez de criar outro framework.
+O driver deve permanecer em userspace sempre que as interfaces e permissões atuais permitirem. Reutilizar crates, APIs e convenções já presentes em `/base`, em vez de criar outro framework ou presumir a existência de um repositório separado de drivers.
 
-### Redox base
+### Espelho histórico
 
-Recebe os componentes essenciais de userspace somente quando necessário para a distribuição e integração. Não duplicar drivers que pertencem ao repositório de drivers.
+O antigo `redox-os/drivers` no GitHub serve somente como referência histórica para rastrear código legado. Não é a localização atual dos drivers nem o destino recomendado para novas contribuições.
 
 ### RedoxPhone
 
@@ -334,10 +329,9 @@ Eu apresentaria isso como uma proposta incremental ao projeto Redox, não como u
 
 🌈 ## 11. Referências
 
-- Redox drivers (espelho GitHub, marcado como arquivado): https://github.com/redox-os/drivers
-- Redox drivers (origem GitLab): https://gitlab.redox-os.org/redox-os/drivers
-- Código inputd no espelho: https://github.com/redox-os/drivers/tree/master/inputd
-- Código inputd ProducerHandle: https://github.com/redox-os/drivers/blob/master/inputd/src/lib.rs
+- Redox build system e árvore de componentes: https://github.com/redox-os/redox
+- Redox Base (`/base`): localização atual indicada pela organização do projeto; consultar a árvore vigente no checkout oficial antes de selecionar arquivos e APIs.
+- Antigo espelho de drivers (somente histórico; arquivado em 28/04/2026): https://github.com/redox-os/drivers
 - Redox Book, Scheme Operation: https://github.com/redox-os/book/blob/master/src/scheme-operation.md
 - Redox Book, Our Goals e arquitetura de drivers userspace: https://github.com/redox-os/book/blob/master/src/our-goals.md
 - Linux Device Tree touchscreen bindings, referência de diversidade de controladores: https://linux.googlesource.com/linux/kernel/git/torvalds/linux/+/refs/heads/master/Documentation/devicetree/bindings/input/touchscreen/
@@ -350,7 +344,7 @@ Este documento é uma proposta de arquitetura. Não cria driver, não altera inp
 
 Ordem recomendada:
 
-1. auditar a API atual de inputd e `orbclient::Event` na origem GitLab;
+1. auditar a árvore atual de `/base` e localizar nela o pipeline de input e suas APIs;
 2. implementar e testar um produtor sintético;
 3. definir a menor extensão de evento necessária para single-touch;
 4. identificar o controlador e o barramento do SM-G780F Exynos;
