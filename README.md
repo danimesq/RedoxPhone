@@ -1,60 +1,69 @@
 # <img src="RedoxPhone_logo.svg" title="Redox Phone" alt="Redox Phone logo">
 
-**Redox, for AOSP.**
+**Redox, for the Galaxy in your hands.**
 
-RedoxPhone is the phone-shaped expression of the Redox idea: bringing its identity and ambitions into the Android Open Source Project ecosystem, with the **Samsung Galaxy S20 FE** as its concrete device horizon.
+RedoxPhone brings the Redox identity into the Android Open Source Project world, with the **Samsung Galaxy S20 FE** as its chosen destination. It is an attempt to make a familiar piece of hardware feel like a platform to explore, understand and reshape.
 
-This repository is a starting point for that effort, not a claim that every model variant is already supported. The Galaxy S20 FE family includes different hardware platforms, so device support, compatibility and installation instructions must always identify the exact model.
+This repository is a starting point, not a claim that every Galaxy S20 FE variant is already supported. The family includes different hardware platforms; compatibility and installation instructions must identify the exact model.
 
-## 🌌 Why this logo?
+## 🌌 A little machine with a little heart
 
-The mark brings together three histories:
+The logo is a meeting of three things that might not have been expected to orbit one another:
 
-- **The Android robot** represents the open mobile platform and the ecosystem in which this work takes shape.
-- **The Redox electron shells** turn the robot into a small celestial body. The orbit motif comes from the Redox visual identity: a reminder that systems are connected, that energy moves, and that a phone can be a world of its own.
-- **The hairy heart** gives that machine a pulse. It is deliberately odd, affectionate and unmistakably human.
+- **The Android robot:** the recognizable inhabitant of the open mobile world.
+- **The Redox electron shells:** the old Redox visual language, wrapped around the robot like an orbit. They suggest motion, connection and a system larger than the device itself.
+- **The hairy heart:** a peculiar piece of Android history, rescued from an old misunderstanding and given a new purpose.
 
-The heart is not decoration pasted onto a robot. It is the reason the robot is here: technology is built by people, carried through their lives, and made meaningful by what they choose to do with it.
+The robot gives the emblem a body. The heart gives it a reason to beat. The orbit gives it somewhere to go.
 
-## 💛 The hairy-heart incident (2014–2015)
+And that heart is not a random joke. Its story is part of the meaning.
 
-In 2014, Google's Android emoji artwork became the unlikely star of a tiny internet legend.
+## 💛 The hairy heart: a human interpretation that grew legs (2014–2015)
 
-The Unicode reference artwork for the **yellow heart** used dots as a monochrome indication of color. Google's Android 4.4 rendering interpreted those dots as short hairs, turning the expected yellow heart into a pink, fuzzy-looking heart. A symbol meant to say “yellow heart” suddenly looked like it had a grooming routine.
+The story begins with a tiny difference between what a picture meant and what someone thought it looked like.
 
-People noticed, screenshots travelled, and the oddity became known as the **hairy heart**. It was discussed publicly in 2014, documented in Google's issue tracker, and called out in the emoji press. The artwork was subsequently corrected; by the Android 5.0 emoji refresh, the hairy-heart era was over.
+Unicode's reference artwork for **💛 Yellow Heart** used a dotted pattern to indicate yellow in a monochrome chart. It was a visual convention, not texture. When Google's emoji illustrators translated the reference into Android artwork, they read those dots as little hairs or stubble. The result was a pink heart covered in tiny marks: not yellow, not smooth, and not at all what the character was meant to represent.
 
-A small rendering mistake had briefly become a piece of mobile history.
+That is the beautiful absurdity of it: **the computer did not misunderstand the heart. A human being did.** The software faithfully carried that interpretation onto millions of screens.
 
-We keep it alive here on purpose.
+The oddity became public folklore in 2014. People compared platforms, shared screenshots and gave the unexpected design a name: the *hairy heart*. It was eventually corrected, but the story kept circulating through 2015 and beyond. A tiny act of mistaken interpretation had escaped its original artwork and become a shared joke.
 
-Not because the old rendering was technically correct, and not because every mistake deserves preservation, but because this particular accident acquired a character of its own. It was strange, warm, funny and memorable. The internet saw a rendering bug and gave it folklore.
+We chose to bring it back.
 
-The RedoxPhone emblem reclaims that little survivor. What was once an unintended detail becomes an intentional heart: a reminder that imperfections can become identity, that software history is also human history, and that affection does not need to look polished to be real.
+Not to preserve the mistake as a mistake, but to give its afterlife a home. The hairy heart is proof that meaning does not always arrive exactly as intended. Sometimes it takes a wrong turn, picks up a personality, and becomes dear to people for reasons its creators never planned.
 
-## 📱 Why the Galaxy S20 FE?
+There is something wonderfully human in that. We make things, misunderstand things, laugh at what we have made, and sometimes decide that the unexpected result deserves to stay.
 
-The Galaxy S20 FE is the project's tangible meeting point between the Redox vision and the AOSP mobile world. It is not just a generic phone silhouette beneath a logo: it is the device that gives this effort a physical destination.
+The heart in this logo is no longer an accident. It is a deliberate act of affection toward an accidental icon.
 
-“Galaxy S20 FE” covers multiple hardware variants. Snapdragon and Exynos models are not interchangeable, and support must be established and documented per exact model. The name of a device family is not a compatibility guarantee.
+## 📱 Why Redox for Galaxy S20 FE?
 
-The ambition is to make the phone feel less like a sealed appliance and more like a platform: something that can be understood, adapted and shaped by the people who use it.
+A galaxy is a vast system held together by motion: stars, planets, paths and countless relationships. A phone is a much smaller world, but it also gathers a universe of connections into the palm of a hand.
 
-## ✨ What the emblem means
+The **Galaxy S20 FE** is where this particular Redox story is meant to become tangible. “For Galaxy S20 FE” gives the project a real device to work toward, rather than leaving it as an abstract idea about mobile freedom.
+
+The name covers multiple hardware variants. Snapdragon and Exynos models are not interchangeable, and support must be established per exact model. A shared family name is not a compatibility promise.
+
+The Redox orbit around the Android robot is therefore more than a decorative flourish: it is a small constellation around the device this project calls home. The logo joins the platform, the project and the hardware in one image.
+
+## ✨ What the emblem says
 
 The robot is the body.
-The hairy heart is the pulse.
-The electron shells are the motion around them.
-The Galaxy is the place where the idea becomes real.
+The heart is the pulse.
+The orbit is the journey.
+The Galaxy is the horizon.
 
-Together, they tell a small story about technology with room for personality: open systems need not be soulless, engineering can carry humor, and even an old emoji accident can find a second life orbiting a phone.
+We could have drawn a perfectly polished machine and called it a day. Instead, we gave it a heart that came from a human misunderstanding, survived because people found it funny, and returned because we found meaning in keeping it.
 
-**RedoxPhone: a little Android, a little stardust, and a heart that was never meant to be smooth.**
+Because technology is never only the machine. It is also the people who interpret it, the stories they attach to it, the imperfections they remember, and the care with which they make something their own.
+
+**RedoxPhone: an open little world, circling a familiar Galaxy, with a heart that was never supposed to be hairy.**
 
 ## 📚 Historical references
 
-- [Google Issue Tracker: “Emoji hearts do not follow Unicode standard” (filed July 2014)](https://issuetracker.google.com/issues/36999316)
+- [Google Issue Tracker: “Emoji hearts do not follow Unicode standard” (July 2014)](https://issuetracker.google.com/issues/36999316)
 - [Engadget: “You may be accidentally sending friends a hairy heart emoji” (April 30, 2014)](https://www.engadget.com/2014-04-30-you-may-be-accidentally-sending-friends-a-hairy-heart-emoji.html)
+- [The Next Web: “This bizarre emoji was a thing thanks to a fuck up by Google” (July 5, 2016)](https://thenextweb.com/news/pink-hairy-hart-emoji)
 - [Emojipedia: Android 5.0 Emoji Changelog (November 26, 2014)](https://blog.emojipedia.org/android-50-emoji-changelog/)
 
 *RedoxPhone is an independent project and is not affiliated with or endorsed by Google or Samsung. Android is a trademark of Google LLC; Galaxy is a trademark of Samsung Electronics.*
