@@ -274,3 +274,8 @@ Quando um patch genérico for aceito upstream, remover sua cópia local e atuali
 🌈 ## 10. Estado
 
 Este documento é uma proposta de arquitetura e planejamento. Não afirma que os diretórios, scripts, patches, drivers ou payloads descritos já existam. Nenhuma alteração foi feita nos repositórios oficiais do Redox por meio deste documento.
+
+
+🌈 ## Touchscreen reutilizável
+
+A proposta específica para uma infraestrutura de touchscreen compartilhada entre telefones Android e placas Raspberry Pi está documentada em [Touchscreen no Redox: driver básico e arquitetura reutilizável](reusable-touchscreen-driver-architecture.md). Ela aproveita a arquitetura userspace/inputd existente e separa transporte, driver de controlador e eventos normalizados.
