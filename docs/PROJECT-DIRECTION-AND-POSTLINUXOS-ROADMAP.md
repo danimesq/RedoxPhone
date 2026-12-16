@@ -266,7 +266,29 @@ These workstreams can share documentation and research. They should not be colla
 7. Audit the current Redox AArch64 implementation and the bootloader's real target support before committing to an implementation plan.
 8. Keep ARMv7 as the current personal priority; prepare research notes without silently changing that order.
 
-🌈 ## 13. Intended long-term direction
+🌈 ## 13.1 Product-identity transition: RedoxPhone → PostLinuxOS
+
+The project has an explicit identity-change milestone tied to a visible mobile-graphics capability, not merely to a calendar date or a repository rename.
+
+**When multi-touch is working graphically in Orbital and the interface adapts the size of its elements for mobile use, the project will transition from the name RedoxPhone to PostLinuxOS and adopt a new logo.**
+
+This milestone requires both parts:
+
+1. **Graphical multi-touch in Orbital:** touch input must reach the graphical environment and support genuine multi-touch interaction, rather than only being detected by a low-level driver or represented as a single mouse pointer.
+2. **Mobile-adaptive interface sizing:** graphical elements must adapt their dimensions and interaction targets for a phone-sized display and touch use.
+
+Only when both capabilities have been achieved does the planned identity transition trigger. A touchscreen driver compiling, input events appearing in logs, single-touch support, or a desktop interface merely running on the phone does not satisfy the milestone by itself.
+
+At that point, the project identity changes as a coordinated product transition:
+
+- project/product name: **RedoxPhone → PostLinuxOS**;
+- logo: replace the RedoxPhone logo with the new PostLinuxOS identity;
+- documentation and user-facing references: update the project name and visual identity consistently;
+- historical references: retain RedoxPhone when describing the project's earlier phase, repository history, or the milestone that led to the transition.
+
+This is a planned future milestone. Until its acceptance criteria are met, **RedoxPhone remains the current project identity**, while PostLinuxOS remains the intended distribution/product name and future identity.
+
+🌈 ## 14. Intended long-term direction
 
 The intended progression is:
 
