@@ -1,13 +1,13 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg"
      xmlns:xlink="http://www.w3.org/1999/xlink"
-     width="900" height="260" viewBox="0 0 900 260"
+     width="760" height="220" viewBox="0 0 760 220"
      role="img" aria-labelledby="logo-title logo-desc">
   <title id="logo-title">Redox Phone</title>
   <desc id="logo-desc">Redox Phone wordmark paired with the Android robot and its hairy heart emblem.</desc>
 
   <g id="android-emblem">
-    <svg x="35" y="12" width="170" height="236" viewBox="-147 -70 294 408" overflow="visible">
+    <svg x="32" y="65" width="65" height="90" viewBox="-147 -70 294 408" overflow="visible">
       <defs>
   <!-- Expand the heart silhouette to create a white sticker border. -->
   <filter id="sticker-outline" x="-12%" y="-12%" width="124%" height="124%" color-interpolation-filters="sRGB">
@@ -113,7 +113,7 @@
   </g>
 
   <g id="wordmark" fill="#202124" font-family="Inter, Roboto, 'Helvetica Neue', Arial, sans-serif">
-    <text x="238" y="164" font-size="112" font-weight="750" letter-spacing="-5">Redox</text>
-    <text x="565" y="164" font-size="76" font-weight="500" letter-spacing="-2">Phone</text>
+    <text x="125" y="139" font-size="100" font-weight="750" letter-spacing="-4">Redox</text>
+    <text x="420" y="139" font-size="68" font-weight="500" letter-spacing="-1.5">Phone</text>
   </g>
 </svg>
