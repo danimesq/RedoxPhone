@@ -419,3 +419,12 @@ O Linux é o mapa de engenharia do hardware. O Redox precisa conquistar o contro
 ---
 
 **Estado deste documento:** estudo e plano de implementação. Nenhum payload Redox foi ainda confirmado bootando no SM-G780F. As etapas descritas são propostas; os resultados do Linux citados são os documentados pelo projeto Exynos consultado.
+
+
+🌈 ## 12. Arquitetura upstream e empacotamento RedoxPhone
+
+A divisão de responsabilidades entre os repositórios oficiais do Redox e o RedoxPhone, incluindo mudanças propostas no kernel, bootloader e base, estrutura de diretórios, bootstrap, empacotamento, política de patches e fases por repositório, foi detalhada em um documento complementar:
+
+- [Arquitetura: Redox upstream vs. RedoxPhone](redox-upstream-vs-redoxphone-architecture.md)
+
+Esse documento é uma proposta de arquitetura, não uma descrição de implementações já existentes.
