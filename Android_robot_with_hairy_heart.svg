@@ -1,7 +1,19 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="-147 -70 294 408" role="img" aria-labelledby="title desc">
 <title id="title">Android with a hairy heart</title>
-<desc id="desc">The Android robot without legs, with the original hairy heart symbol centered underneath.</desc>
+<desc id="desc">The Android robot without legs, with an upside-down hairy heart sticker outlined in white underneath.</desc>
+<defs>
+  <!-- Expand the heart silhouette to create a white sticker border. -->
+  <filter id="sticker-outline" x="-12%" y="-12%" width="124%" height="124%" color-interpolation-filters="sRGB">
+    <feMorphology in="SourceAlpha" operator="dilate" radius="3.2" result="expanded"/>
+    <feFlood flood-color="#FFFFFF" result="white"/>
+    <feComposite in="white" in2="expanded" operator="in" result="outline"/>
+    <feMerge>
+      <feMergeNode in="outline"/>
+      <feMergeNode in="SourceGraphic"/>
+    </feMerge>
+  </filter>
+</defs>
 
 <g fill="#a4c639">
 <use stroke-width="14.4" xlink:href="#b" stroke="#FFF"/>
@@ -20,7 +32,7 @@
 </g>
 
 <svg x="-64" y="205" width="128" height="128" viewBox="0 0 128 128" overflow="visible">
-<g>
+<g filter="url(#sticker-outline)" transform="rotate(180 64 64)">
 	<path fill="#2F2F2F" d="M125.03,38.6c-3.28-0.86-6.78-1.02-10.15-0.46c-1.13,0.19-2.25,0.46-3.31,0.79l-0.31,0.09
 		c-0.74,0.23-1.63,0.57-2,1.09c-0.92,1.33-0.34,3.26-0.14,3.82c0.41,1.13,1.8,2.31,3.05,2.19c0.58-0.06,1.14-0.27,1.68-0.46
 		c0.34-0.12,0.68-0.24,1-0.32c2.76-0.66,5.66-0.63,8.39,0.09c0.82,0.21,1.68,0.12,2.43-0.24c0.93-0.45,1.62-1.28,1.88-2.29
