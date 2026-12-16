@@ -176,6 +176,22 @@ The long-term Linux laboratory goal is to move from the current documented bring
 
 These are goals, not promises of easy or immediate completion. Audio, camera and modem work may require substantial reverse engineering, firmware analysis, undocumented protocols, and cooperation with upstream driver maintainers.
 
+### Broader mobile hardware and connectivity goals
+
+The intended PostLinuxOS experience is a genuinely useful phone, not merely a bootable Redox board. The project will work toward native support for the following capabilities, tracking each one against the exact device and hardware revision:
+
+- **Wi-Fi**, including connection management, scanning, authentication and stable data transfer;
+- **NFC**, including controller discovery and practical tag/card communication where the hardware and firmware permit it;
+- **ambient-light sensor**, with readings exposed to the system so the mobile environment can react to surrounding light;
+- **fingerprint sensor**, including secure-enough enrollment and authentication integration appropriate to the device's capabilities;
+- **cellular connectivity**, including **3G and 4G/LTE data and voice calls** where supported by the modem, carrier and available firmware;
+- **audio/sound**, including speakers, microphones, earpiece, routing, volume controls and call audio paths;
+- the remaining sensors and device functions needed for a complete mobile experience.
+
+For cellular support, the project intends to investigate and port or adapt useful components from the Linux ecosystem, explicitly including **ModemManager** and relevant supporting projects and protocol libraries. This is a porting/integration goal, not an assumption that Linux services can run unchanged: dependencies, hardware control, IPC, device discovery and service lifecycle must be adapted to Redox. The same principle applies to other Linux-origin components: reuse protocol knowledge and portable code where licensing and architecture allow, while keeping the resulting system independent of a Linux kernel.
+
+A modem being detected or registered on a network is not sufficient to claim working telephony. Voice calls require a complete path across modem control, call state, audio routing, microphone and speaker, and recovery from disconnects. 3G/4G availability also depends on the modem variant, carrier support and local network availability.
+
 Each subsystem should be tracked independently with evidence: build logs, boot logs, device enumeration, functional tests, stability tests, and known limitations. A feature should not be called working merely because a driver compiles or a device node appears.
 
 🌈 ## 9. Redox bring-up strategy
@@ -239,9 +255,36 @@ A first serial shell is a meaningful milestone. A graphical desktop, audio, came
 | Exynos Linux laboratory | Reproduce and extend mainline Linux on SM-G780F | Hardware access and safe flashing |
 | Snapdragon/Exynos study | Compare source trees and identify genuinely shared components | Repository snapshots and source audit |
 | PostLinuxOS product layer | Define Redox-based mobile distribution, services and UI | Redox core and device support |
+| Mobile hardware and telephony | Bring up Wi-Fi, NFC, ambient light, fingerprint, audio and 3G/4G voice/data | Per-device hardware research, firmware and Redox service integration |
+| Device-port repositories | Start the S20 FE Exynos port in RedoxPhone, then extract it and add later devices as submodules | A complete, independently maintainable first device port |
 | Redox Exynos platform | Bring native Redox up on the S20 FE | AArch64 core plus hardware notes |
 
 These workstreams can share documentation and research. They should not be collapsed into one giant port or allowed to obscure which operating system and architecture each result belongs to.
+
+🌈 ## 10.1 Device-port repository lifecycle
+
+The first Galaxy S20 FE Exynos port will initially live **inside the RedoxPhone repository**. Keeping the first device integration close to the main project makes early development, shared research, bring-up and rapid iteration easier while the product and device-port boundaries are still being established.
+
+Once the **S20 FE Exynos device port is complete and sufficiently self-contained**, it is intended to move into its own external repository. At that point, the PostLinuxOS repository will consume it as a **Git submodule**, pinned to a specific revision. The main PostLinuxOS repository will hold the distribution-level integration and the references to supported device ports, rather than absorbing every device's board-specific implementation.
+
+The same model is intended for subsequent phones. Each device gets its own independently maintained port repository and can be included by PostLinuxOS as a submodule. The planned device family is deliberately open-ended and may include, among others:
+
+- Samsung Galaxy S20 FE Exynos (the initial port, extracted after completion);
+- Samsung Galaxy S20 FE Snapdragon;
+- Google Pixel devices, with each exact model treated as a distinct target;
+- Sony Xperia devices, likewise tracked per exact model;
+- Alcatel Pixi 3 4.5;
+- other Android-era phones as their hardware, documentation and maintainability make them viable targets.
+
+A device name or product family is not a compatibility guarantee. Each port must identify its exact model, SoC, board revision, boot chain, firmware requirements, peripherals and supported capabilities. For example, the S20 FE Exynos and Snapdragon ports remain separate device targets even though they share a commercial product name.
+
+The intended repository relationship is:
+
+- **PostLinuxOS:** distribution/product integration, common mobile experience, shared configuration, release coordination and the manifest or submodule references for supported devices;
+- **individual device-port repositories:** board-specific boot integration, Device Trees or equivalent hardware descriptions, firmware manifests, hardware-specific drivers/configuration, test procedures and device documentation;
+- **Redox upstream and shared Redox components:** reusable operating-system functionality that should not be duplicated in every phone port.
+
+The extraction is a planned lifecycle transition, not a reason to split the first port prematurely. Preserve history and attribution when moving the S20 FE Exynos work. Pin submodule revisions for reproducible builds, document how to initialize/update them, and keep device-specific changes out of the shared distribution layer unless they are genuinely generic.
 
 🌈 ## 11. Safety, reproducibility and research rules
 
@@ -292,11 +335,11 @@ This is a planned future milestone. Until its acceptance criteria are met, **Red
 
 The intended progression is:
 
-**Mainline Linux hardware research on Exynos → a more complete mobile Linux reference environment → native Redox AArch64 bring-up → PostLinuxOS on the Galaxy S20 FE → additional Android-era devices.**
+**Mainline Linux hardware research on Exynos → a more complete mobile Linux reference environment → native Redox bring-up → a complete S20 FE Exynos port developed inside RedoxPhone → extraction into its own device repository → PostLinuxOS integrating it as a pinned submodule → additional independently maintained device ports.**
 
 The Snapdragon S20 FE project is a valuable comparative source. It is not the target hardware for the owner's first phone, and its code is not assumed to be directly portable to Exynos.
 
-The Linux stage should make the hardware less mysterious. The Redox stage should turn that knowledge into an independent operating system. PostLinuxOS is the name for the mobile Redox distribution that eventually brings those pieces together.
+The Linux stage should make the hardware less mysterious. The Redox stage should turn that knowledge into an independent operating system. PostLinuxOS is the name for the mobile Redox distribution that eventually brings those pieces together. Its ambition includes the everyday capabilities expected of a phone: wireless networking, NFC, useful sensors, fingerprint authentication, sound and cellular connectivity with voice calls, not just a graphical interface on a touchscreen.
 
 ---
 
