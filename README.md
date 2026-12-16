@@ -6,6 +6,10 @@ RedoxPhone brings the Redox identity into the Android Open Source Project world,
 
 This repository is a starting point, not a claim that every Galaxy S20 FE variant is already supported. The family includes different hardware platforms; compatibility and installation instructions must identify the exact model.
 
+## 🧭 Project direction and technical roadmap
+
+The development plan, Linux hardware research sources, Snapdragon/Exynos comparison strategy, ARMv7-first priority, AArch64 Redox bring-up path, and the **PostLinuxOS** concept are documented in the [Project Direction and PostLinuxOS Roadmap](docs/PROJECT-DIRECTION-AND-POSTLINUXOS-ROADMAP.md).
+
 ## 🌌 A little machine with a little heart
 
 The logo is a meeting of three things that might not have been expected to orbit one another:
