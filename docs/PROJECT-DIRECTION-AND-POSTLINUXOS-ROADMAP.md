@@ -286,6 +286,20 @@ The intended repository relationship is:
 
 The extraction is a planned lifecycle transition, not a reason to split the first port prematurely. Preserve history and attribution when moving the S20 FE Exynos work. Pin submodule revisions for reproducible builds, document how to initialize/update them, and keep device-specific changes out of the shared distribution layer unless they are genuinely generic.
 
+🌈 ## 10.2 Paired device coverage with Floflis / FLOSP Flandromeda
+
+PostLinuxOS and **Floflis / FLOSP Flandromeda** are intended to evolve as paired mobile-platform efforts, with the goal of growing their supported-device counts together and maintaining a comparable device-coverage pace.
+
+The intention is not simply to support a large number of phones in one project while the other falls behind. Each device brought into the supported portfolio should be considered across both efforts, with corresponding device support planned and advanced in tandem. The long-term target is **device-count parity** between PostLinuxOS and Floflis / FLOSP Flandromeda, with both projects expanding their catalogs at a similar pace.
+
+This coordination does not mean the two projects share one operating-system implementation or that a device port can be copied unchanged between them. Their kernels, system architectures, drivers, hardware abstractions and integration layers remain distinct. The projects can share device research, hardware inventories, protocol findings, test knowledge and automation where appropriate, while implementing each device according to its own architecture.
+
+For Floflis / FLOSP Flandromeda, this direction is consistent with the **one core, multiple devices** model: keep Flandromeda Core hardware-independent and handle each phone through its own device-specific integration. The S20 FE Exynos is an initial reference target, not a mold that every later device must follow. PostLinuxOS follows its own Redox-based architecture and the device-port lifecycle described above.
+
+The intended development model is **LLM-led**. Large language models should lead and accelerate much of the cross-project engineering workflow: repository and hardware research, source comparison, port planning, code adaptation, driver and service development, test generation, debugging, documentation and coordination between device ports. This is a deliberate productivity strategy for pursuing broad device coverage across both ecosystems.
+
+LLM-led development does not lower the acceptance bar. Generated or adapted code must still be reviewed, built, tested and validated against real device behavior. Each project should maintain an explicit device-support matrix with per-model status and evidence, so that paired progress is measurable and claims of support reflect working capabilities rather than code-generation volume.
+
 🌈 ## 11. Safety, reproducibility and research rules
 
 1. **Identify the exact model first.** r8s and r8q are different hardware targets. Never flash an image just because it says Galaxy S20 FE.
